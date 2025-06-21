@@ -462,3 +462,45 @@ This causes the element to maintain its actual width; if you increase the paddin
 * In this situation, using max-width will improve the browser's handling of small windows.
 
 * Tip:** Drag the browser window to smaller than 500px wide**, to see the difference between the two divs!
+
+## CSS Text
+### Text Color
+* a color name - like "red"
+* a HEX value - like "#ff0000"
+* an RGB value - like "rgb(255,0,0)"
+
+**Important: High contrast is very important for people with vision problems**. So, always ensure that the contrast between the text color and the background color (or background image) is good!
+
+## Text Alignment and Text Direction
+* text-align
+* text-align-last
+* direction
+* unicode-bidi
+* vertical-align
+
+## Text Alignment
+* A text can be left or right aligned, centered, or justified.
+* (left alignment is default if text direction is left-to-right, and right alignment is default if text direction is right-to-left)
+
+When the text-align property is set to "justify", each line is stretched so that every line has equal width, and the left and right margins are straight (like in magazines and newspapers):
+
+![image](https://github.com/user-attachments/assets/f6665aa3-97be-41c8-9523-7cea9105f2f9)
+
+## The text-align-last property specifies how to align the last line of a text
+
+![image](https://github.com/user-attachments/assets/95310daa-880f-4adc-b337-d5cae367fd37)
+
+
+## The direction and unicode-bidi properties can be used to change the text direction of an element:
+
+p {
+  direction: rtl;
+  unicode-bidi: bidi-override;
+}
+
+![image](https://github.com/user-attachments/assets/19404320-a332-4b9d-b275-1b5e2b012582)
+
+## The vertical-align property sets the vertical alignment of an element.
+![image](https://github.com/user-attachments/assets/a18246f3-91d4-4168-a55b-2bd914a5ca1c)
+
+![image](https://github.com/user-attachments/assets/7ab7468b-f965-48b5-8b46-0a0e91a51ef2)
