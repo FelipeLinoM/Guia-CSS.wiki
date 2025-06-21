@@ -75,3 +75,55 @@ HTML: <!-- These paragraphs will be red -->
 * Border Color
 
 * CSS Color Values: Can also be specified using RGB values, HEX values, HSL values, RGBA values, and HSLA values.
+
+## Background-color
+Opacity / Transparency: It can take a value from 0.0 - 1.0. The lower value, the more transparent:
+
+**Note: When using the opacity property to add transparency to the background of an element, all of its child elements inherit the same transparency. This can make the text inside a fully transparent element hard to read.**
+
+div {
+  background-color: green;
+  opacity: 0.3;
+}
+div {
+  background: rgba(0, 128, 0, 0.3) /* Green background with 30% opacity */
+}
+
+## CSS background-image
+By default, the image is repeated so it covers the entire element.
+
+body {
+  background-image: url("paper.gif");
+}
+p {
+  background-image: url("paper.gif");
+}
+
+## CSS background-repeat
+By default, the background-image property repeats an image both horizontally and vertically.
+
+body {
+  background-image: url("gradient_bg.png");
+  background-repeat: repeat-x;
+}
+**Tip: To repeat an image vertically, set background-repeat: repeat-y;**
+
+### Show the background image only once:
+![image](https://github.com/user-attachments/assets/c8cf5cd0-348a-4b3d-bc16-1bd06688a8b2)
+
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+}
+
+## CSS background-position:
+![image](https://github.com/user-attachments/assets/3eda425f-a408-44dd-85d3-a2337813d435)
+
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+}
+
+
+## CSS Background Attachment
