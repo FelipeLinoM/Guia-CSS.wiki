@@ -20,6 +20,7 @@ The CSS box model is essentially a box that wraps around every HTML element. It 
 The box model allows us to add a border around elements, and to define space between elements. 
 
 Ex:
+
 ![image](https://github.com/user-attachments/assets/5f3d1e25-8088-42dd-b1f9-ce807f2418a1)
 
 * To set the width and height of an element correctly in all browsers, you need to know how the box model works.
@@ -31,8 +32,72 @@ Ex:
 
 ![image](https://github.com/user-attachments/assets/54866be8-32dc-4190-9231-0a501e9c065b)
 
+## CSS Outline
+An outline is a line drawn outside the element's border.
 
+![image](https://github.com/user-attachments/assets/a2071799-098f-4b9c-87f7-7f6cc3d469d2)
 
+Element stand-out:
+
+![image](https://github.com/user-attachments/assets/3253eb3e-3931-4c47-a5ac-37f2b1e2f073)
+
+Properties:
+* outline-style
+* outline-color
+* outline-width
+* outline-offset
+* outline
+
+**_Note:** Outline differs from Unlike border, the outline is drawn outside the element's border, and may overlap other content. Also, the outline is NOT a part of the element's dimensions; the element's total width and height is not affected by the width of the outline._
+
+EX:
+p.dotted {outline-style: dotted;}
+p.dashed {outline-style: dashed;}
+p.solid {outline-style: solid;}
+p.double {outline-style: double;}
+p.groove {outline-style: groove;}
+p.ridge {outline-style: ridge;}
+p.inset {outline-style: inset;}
+p.outset {outline-style: outset;}
+
+![image](https://github.com/user-attachments/assets/d62ba5ca-1cec-4fd0-8e52-3b2b60e6016f)
+
+## CSS Outline Width
+* thin (typically 1px)
+* medium (typically 3px)
+* thick (typically 5px)
+* A specific size (in px, pt, cm, em, etc)
+
+![image](https://github.com/user-attachments/assets/c2564c19-3ab2-4df7-84bb-9d7ae6379d37)
+
+EX code:
+p.ex1 {
+  border: 1px solid black;
+  outline-style: solid;
+  outline-color: red;
+  outline-width: thin;
+}
+
+p.ex2 {
+  border: 1px solid black;
+  outline-style: solid;
+  outline-color: red;
+  outline-width: medium;
+}
+
+p.ex3 {
+  border: 1px solid black;
+  outline-style: solid;
+  outline-color: red;
+  outline-width: thick;
+}
+
+p.ex4 {
+  border: 1px solid black;
+  outline-style: solid;
+  outline-color: red;
+  outline-width: 4px;
+}
 
 
 ## CSS Selectors
