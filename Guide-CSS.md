@@ -53,3 +53,16 @@ h1,h2,p{}
 * Inline CSS - May be used to apply a unique style for a single element.
 
 _****Tip: An inline style loses many of the advantages of a style sheet (by mixing content with presentation). Use this method sparingly.****_
+
+
+
+## Cascading Order
+* Inline style (inside an HTML element)
+* External and internal style sheets (in the head section)
+* Browser default
+So, an inline style has the highest priority, and will override external and internal styles and browser defaults.
+
+
+## HTML and CSS Comments
+CSS: /* Set text color to red */
+HTML: <!-- These paragraphs will be red -->
