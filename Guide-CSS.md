@@ -127,3 +127,35 @@ body {
 
 
 ## CSS Background Attachment
+The background-attachment property specifies whether the background image should scroll or be fixed (will not scroll with the rest of the page):
+
+Specify that the **background image should be fixed:**
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-attachment: fixed;
+}
+
+The background image **should scroll with the rest of the page:**
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-attachment: scroll;
+}
+
+
+## CSS background - Shorthand property:
+Use the shorthand property to set the background properties in one declaration:
+body {
+  background: #ffffff url("img_tree.png") no-repeat right top;
+}
+
+When using the **shorthand** property **the order of the property values is:**
+
+* background-color
+* background-image
+* background-repeat
+* background-attachment
+* background-position
