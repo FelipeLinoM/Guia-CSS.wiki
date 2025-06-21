@@ -312,6 +312,7 @@ padding: 25px 50px 75px;
 * top padding is 25px
 * right and left paddings are 50px
 * bottom padding is 75px
+
 ![image](https://github.com/user-attachments/assets/ae86b782-75ce-4fc5-b200-7b34dda45ac0)
 
 ### If the padding property has two values:
@@ -319,6 +320,7 @@ padding: 25px 50px 75px;
 padding: 25px 50px;
 * top and bottom paddings are 25px
 * right and left paddings are 50px
+
 ![image](https://github.com/user-attachments/assets/569d9665-111f-4bda-b44a-9c4ca8fd9e66)
 
 ### Padding and Element Width
@@ -330,6 +332,23 @@ This causes the element to maintain its actual width; if you increase the paddin
 ![image](https://github.com/user-attachments/assets/8ff15488-ec23-4713-b14b-a583160c17b6)
 
 
+## CSS Height, Width and Max-width
+* The height and width properties do not include padding, borders, or margins. It sets the height/width of the area inside the padding, border, and margin of the element.
 
+### Values:
+* auto - This is default. The browser calculates the height and width
+* length - Defines the height/width in px, cm, etc.
+* % - Defines the height/width in percent of the containing block
+* initial - Sets the height/width to its default value
+* inherit - The height/width will be inherited from its parent value
 
+## Setting max-width
+* The max-width property is used to set the **maximum width of an element.**
 
+* The max-width can be specified in **length values, like px, cm, etc., or in percent (%) **of the containing block, or **set to none (this is default. Means that there is no maximum width).**
+
+* The problem with the <div> above occurs **when the browser window is smaller than the width of the element (500px)**. The browser then adds a **horizontal scrollbar** to the page.
+
+* In this situation, using max-width will improve the browser's handling of small windows.
+
+* Tip:** Drag the browser window to smaller than 500px wide**, to see the difference between the two divs!
