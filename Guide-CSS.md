@@ -784,4 +784,67 @@ h1 {
   text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
 }
 
+## Web safe fonts are fonts that are universally installed across all browsers and devices
+### Fallback Fonts
+* However, there are no 100% completely web safe fonts. There is always a chance that a font is not found or is not installed properly.
+p {
+font-family: Tahoma, Verdana, sans-serif;
+}
 
+**## Best Web Safe Fonts for HTML and CSS**
+* Arial (sans-serif)
+* Verdana (sans-serif)
+* Tahoma (sans-serif)
+* Trebuchet MS (sans-serif)
+* Times New Roman (serif)
+* Georgia (serif)
+* Garamond (serif)
+* Courier New (monospace)
+* Brush Script MT (cursive)
+
+**Note: **Before you publish your website, always check how your fonts appear on different browsers and devices, and always use [fallback fonts]
+
+## Commonly Used Font Fallbacks
+* Serif
+* Sans-serif
+* Monospace
+* Cursive
+* Fantasy
+
+## CSS Font Style
+* normal - The text is shown normally
+* italic - The text is shown in italics
+* oblique - The text is "leaning" (oblique is very similar to italic, but less supported)
+
+p.normal {
+  font-style: normal;
+}
+
+p.italic {
+  font-style: italic;
+}
+
+p.oblique {
+  font-style: oblique;
+}
+
+![image](https://github.com/user-attachments/assets/d4ea3154-a047-4af6-8a0d-3c82c1ea8de9)
+
+## Font Weight
+p.normal {
+  font-weight: normal;
+}
+
+p.thick {
+  font-weight: bold;
+}
+
+## Font Variant
+p.normal {
+  font-variant: normal;
+}
+
+p.small {
+  font-variant: small-caps;
+}
+![image](https://github.com/user-attachments/assets/f7f4c923-3b17-4598-b585-b5a52ab7b7cd)
