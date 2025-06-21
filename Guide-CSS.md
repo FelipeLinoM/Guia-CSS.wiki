@@ -205,6 +205,92 @@ p.small {
 ![image](https://github.com/user-attachments/assets/f7f4c923-3b17-4598-b585-b5a52ab7b7cd)
 
 
+## CSS Font Size
+_The font-size value can be an absolute, or relative size._
+
+Absolute size:
+
+* Sets the text to a specified size
+* Does not allow a user to change the text size in all browsers (bad for accessibility reasons)
+* Absolute size is useful when the physical size of the output is known
+
+Relative size:
+
+* Sets the size relative to surrounding elements
+* Allows a user to change the text size in browsers
+
+### **Note: If you do not specify a font size, the default size for normal text, like paragraphs, is 16px (16px=1em).**
+
+## Set Font Size With Pixels
+Tip: If you use pixels, you can still use the zoom tool to resize the entire page.
+
+## Set Font Size With Em
+* To allow users to resize the text (in the browser menu), many developers use em instead of pixels.
+
+* 1em is equal to the current font size. **The default text size in browsers is 16px**. So, the default size of 1em is 16px.
+
+* The size can be calculated from pixels to em using this formula: **pixels/16=em**
+
+* O tamanho do texto é fixo: sempre 16 pixels, independentemente da configuração do navegador ou do usuário.
+
+* Isso pode ser um problema para acessibilidade: se alguém quiser aumentar o tamanho da fonte no navegador, o texto em px não aumenta.
+
+* 1em significa: 100% do tamanho da fonte herdado do elemento pai.
+
+* O texto ainda pode ter o mesmo tamanho visual que o de 16px (se o elemento pai for 16px).
+
+* Mas agora ele é “relativo” — ou seja, se o usuário aumentar a fonte padrão do navegador, o texto também aumenta.
+
+O visual do texto em em pode parecer igual ao do texto em px, mas usando em, o texto se adapta melhor às configurações do navegador e do usuário. Isso melhora a acessibilidade e a experiência do usuário.
+
+
+## Use a Combination of Percent and Em
+
+body {
+  font-size: 100%;
+}
+
+h1 {
+  font-size: 2.5em;
+}
+
+h2 {
+  font-size: 1.875em;
+}
+
+p {
+  font-size: 0.875em;
+}
+
+🔹 body { font-size: 100%; }
+Isso define o tamanho da fonte do corpo (body) como 100% do tamanho padrão do navegador.
+
+A maioria dos navegadores tem um valor padrão de 16px, então:
+
+100% = 16px
+
+Serve como base para os elementos filhos (como h1, h2, p), que usam em (unidade relativa ao font-size do pai).
+
+🔹 h1 { font-size: 2.5em; }
+2.5em significa: 2.5 vezes o tamanho da fonte do pai.
+
+Como o body tem 16px, o h1 terá:
+
+2.5 * 16px = 40px
+
+Resultado: o título h1 ficará grande, com 40px de altura.
+
+🔹 p { font-size: 0.875em; }
+0.875em = 0.875 * 16px = 14px
+
+O parágrafo terá um texto ligeiramente menor que o padrão (16px).
+
+🧠 Importante sobre em:
+* O em multiplica o tamanho da fonte do elemento pai.
+
+* Se você usasse em dentro de outro elemento que já tem em aplicado, o valor seria cumulativo (isso pode causar problemas se não for controlado).
+
+
 ## CSS Selectors
 CSS selectors are used to "find" (or select) the HTML elements you want to style.
 
