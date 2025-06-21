@@ -15,8 +15,11 @@ We can divide CSS selectors into five categories:
 
 Simple selectors (select elements based on name, id, class)
 * [Combinator selectors](https://www.w3schools.com/css/css_combinators.asp) (select elements based on a specific relationship between them)
+
 * [Pseudo-class selectors](https://www.w3schools.com/css/css_pseudo_classes.asp) (select elements based on a certain state)
+
 * [Pseudo-elements selectors](https://www.w3schools.com/css/css_pseudo_elements.asp) (select and style a part of an element)
+
 * [Attribute selectors](https://www.w3schools.com/css/css_attribute_selectors.asp) (select elements based on an attribute or attribute value)
 
 
@@ -269,3 +272,64 @@ p {
 
 margin: 25px;
 all four margins are 25px
+
+### The auto Value
+* You can set the margin property to auto to horizontally center the element within its container.
+
+* The element will then take up the specified width, and the remaining space will be split equally between the left and right margins.
+![image](https://github.com/user-attachments/assets/f67bc515-a17c-427f-b876-841243b36cef)
+
+![image](https://github.com/user-attachments/assets/7329a7c5-ec16-4e5f-8716-9f3dd9eddeb6)
+
+
+### ## The inherit Value
+![image](https://github.com/user-attachments/assets/75cc698e-8068-4f56-a466-dec227659502)
+
+**## CSS Margin Collapse**
+* Top and bottom margins of elements are sometimes collapsed into a single margin that is equal to the largest of the two margins.
+
+* This does not happen on left and right margins! Only top and bottom margins!
+
+![image](https://github.com/user-attachments/assets/12975649-dfc6-4992-b6e2-9e028900cf96)
+
+Would be a total of 70px (50px + 20px). But due to margin collapse, the actual margin ends up being 50px.
+
+## CSS Padding
+The CSS padding properties are used to generate space around an element's content, inside of any defined borders.
+
+* length - specifies a padding in px, pt, cm, etc.
+* % - specifies a padding in % of the width of the containing element
+* inherit - specifies that the padding should be inherited from the parent element
+* Note: Negative values are not allowed.
+![image](https://github.com/user-attachments/assets/02189a29-6d27-4ed7-8aad-083e906f14cb)
+
+## Padding - Shorthand Property
+![image](https://github.com/user-attachments/assets/34d31a2d-ad83-48d9-b5df-03a00a5c1630)
+
+### If the padding property has three values:
+
+padding: 25px 50px 75px;
+* top padding is 25px
+* right and left paddings are 50px
+* bottom padding is 75px
+![image](https://github.com/user-attachments/assets/ae86b782-75ce-4fc5-b200-7b34dda45ac0)
+
+### If the padding property has two values:
+
+padding: 25px 50px;
+* top and bottom paddings are 25px
+* right and left paddings are 50px
+![image](https://github.com/user-attachments/assets/569d9665-111f-4bda-b44a-9c4ca8fd9e66)
+
+### Padding and Element Width
+![image](https://github.com/user-attachments/assets/a5f36994-e8af-4762-894f-67e171dfb959)
+* The <div> element is given a width of 300px. However, the actual width of the <div> element will be 350px (300px + 25px of left padding + 25px of right padding)
+
+## Use the box-sizing property to keep the width at 300px, no matter the amount of padding:
+This causes the element to maintain its actual width; if you increase the padding, the available content space will decrease.
+![image](https://github.com/user-attachments/assets/8ff15488-ec23-4713-b14b-a583160c17b6)
+
+
+
+
+
