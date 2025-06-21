@@ -8,6 +8,33 @@ To solve this problem, the World Wide Web Consortium (W3C) created CSS. CSS remo
 
 ![image](https://github.com/user-attachments/assets/d48cf24c-fa2e-496e-9eb9-e0a41c839a83)
 
+
+## The CSS Box Model
+The CSS box model is essentially a box that wraps around every HTML element. It consists of: content, padding, borders and margins. 
+![image](https://github.com/user-attachments/assets/965256d8-73a5-4e91-9e69-1625eebe7ae3)
+
+* Content - The content of the box, where text and images appear
+* Padding - Clears an area around the content. The padding is transparent
+* Border - A border that goes around the padding and content
+* Margin - Clears an area outside the border. The margin is transparent
+The box model allows us to add a border around elements, and to define space between elements. 
+
+Ex:
+![image](https://github.com/user-attachments/assets/5f3d1e25-8088-42dd-b1f9-ce807f2418a1)
+
+* To set the width and height of an element correctly in all browsers, you need to know how the box model works.
+
+* When you set the width and height properties of an element with CSS, you just set the width and height of the content area. To calculate the total width and height of an element, you must also include the padding and borders.
+![image](https://github.com/user-attachments/assets/85b81ec5-26a9-4f30-a6fc-cb4451c8d22c)
+
+![image](https://github.com/user-attachments/assets/de2e21f3-9402-4e86-bef8-f521a8d3720d)
+
+![image](https://github.com/user-attachments/assets/54866be8-32dc-4190-9231-0a501e9c065b)
+
+
+
+
+
 ## CSS Selectors
 CSS selectors are used to "find" (or select) the HTML elements you want to style.
 
@@ -301,6 +328,7 @@ The CSS padding properties are used to generate space around an element's conten
 * % - specifies a padding in % of the width of the containing element
 * inherit - specifies that the padding should be inherited from the parent element
 * Note: Negative values are not allowed.
+
 ![image](https://github.com/user-attachments/assets/02189a29-6d27-4ed7-8aad-083e906f14cb)
 
 ## Padding - Shorthand Property
