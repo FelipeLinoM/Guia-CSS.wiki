@@ -291,6 +291,52 @@ O parágrafo terá um texto ligeiramente menor que o padrão (16px).
 * Se você usasse em dentro de outro elemento que já tem em aplicado, o valor seria cumulativo (isso pode causar problemas se não for controlado).
 
 
+
+
+
+**## Responsive Font Size**
+* The text size can be set with a vw unit, which means the "viewport width".
+
+* That way the text size will follow the size of the browser window
+
+![image](https://github.com/user-attachments/assets/dcfce064-4b2b-46c3-a69f-fa81cf273f6e)
+
+Viewport is the browser window size. 1vw = 1% of viewport width. If the viewport is 50cm wide, 1vw is 0.5cm.
+
+
+## How To Use Google Fonts
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+<style>
+body {
+  font-family: "Sofia", sans-serif;
+}
+</style>
+</head>
+
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Trirong">
+<style>
+body {
+  font-family: "Trirong", serif;
+}
+</style>
+</head>
+
+**Note:** When specifying a font in CSS, always list at minimum one fallback font (to avoid unexpected behaviors). So, also here you should add a generic font family (like serif or sans-serif) to the end of the list.
+
+## Use Multiple Google Fonts
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide|Sofia|Trirong">
+<style>
+h1.a {font-family: "Audiowide", sans-serif;}
+h1.b {font-family: "Sofia", sans-serif;}
+h1.c {font-family: "Trirong", serif;}
+</style>
+</head>
+
+### _**Note: Requesting multiple fonts may slow down your web pages! So be careful about that.**_
+
 ## CSS Selectors
 CSS selectors are used to "find" (or select) the HTML elements you want to style.
 
