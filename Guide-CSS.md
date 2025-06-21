@@ -14,7 +14,13 @@ CSS selectors are used to "find" (or select) the HTML elements you want to style
 We can divide CSS selectors into five categories:
 
 Simple selectors (select elements based on name, id, class)
-[Combinator selectors](https://www.w3schools.com/css/css_combinators.asp) (select elements based on a specific relationship between them)
-[Pseudo-class selectors](https://www.w3schools.com/css/css_pseudo_classes.asp) (select elements based on a certain state)
-[Pseudo-elements selectors](https://www.w3schools.com/css/css_pseudo_elements.asp) (select and style a part of an element)
-[Attribute selectors](https://www.w3schools.com/css/css_attribute_selectors.asp) (select elements based on an attribute or attribute value)
+* [Combinator selectors](https://www.w3schools.com/css/css_combinators.asp) (select elements based on a specific relationship between them)
+* [Pseudo-class selectors](https://www.w3schools.com/css/css_pseudo_classes.asp) (select elements based on a certain state)
+* [Pseudo-elements selectors](https://www.w3schools.com/css/css_pseudo_elements.asp) (select and style a part of an element)
+* [Attribute selectors](https://www.w3schools.com/css/css_attribute_selectors.asp) (select elements based on an attribute or attribute value)
+
+## The CSS id Selector
+* The id selector uses the id attribute of an HTML element to select a specific element.
+* The id of an element is unique within a page
+* write a hash (#) character, followed by the id of the element.
+* **Note: An id name cannot start with a number!**
