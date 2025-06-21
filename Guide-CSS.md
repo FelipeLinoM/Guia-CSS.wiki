@@ -531,6 +531,62 @@ Simple selectors (select elements based on name, id, class)
 * [Attribute selectors](https://www.w3schools.com/css/css_attribute_selectors.asp) (select elements based on an attribute or attribute value)
 
 
+
+## CSS Lists
+* unordered lists (<ul>) - the list items are marked with bullets
+* ordered lists (<ol>) - the list items are marked with numbers or letters
+
+## Different List Item Markers
+ul.a {
+  list-style-type: circle;
+}
+
+ul.b {
+  list-style-type: square;
+}
+
+ol.c {
+  list-style-type: upper-roman;
+}
+
+ol.d {
+  list-style-type: lower-alpha;
+}
+
+![image](https://github.com/user-attachments/assets/3dcfd803-3e3f-4db1-9398-438ec820f6c3)
+
+## An Image as The List Item Marker
+ul {
+  list-style-image: url('sqpurple.gif');
+}
+
+![image](https://github.com/user-attachments/assets/55fdd0f4-b9cc-4042-b6b4-97925282ba92)
+
+list-style-position: outside;" means that the bullet points will be outside the list item. The start of each line of a list item will be aligned vertically. This is default:
+
+![image](https://github.com/user-attachments/assets/83e4d26b-09c4-4b14-b3da-194f20af8138)
+
+list-style-position: inside;" means that the bullet points will be inside the list item. As it is part of the list item, it will be part of the text and push the text at the start:
+
+![image](https://github.com/user-attachments/assets/c9bc2d25-3c7e-4953-8474-a3de54a561df)
+
+ul.a {
+  list-style-position: outside;
+}
+
+ul.b {
+  list-style-position: inside;
+}
+
+## List - Shorthand property
+ul {
+  list-style: square inside url("sqpurple.gif");
+}
+
+* list-style-type (if a list-style-image is specified, the value of this property will be displayed if the image for some reason cannot be displayed)
+* list-style-position (specifies whether the list-item markers should appear inside or outside the content flow)
+* list-style-image (specifies an image as the list item marker)
+
 ## The CSS id Selector
 * The id selector uses the id attribute of an HTML element to select a specific element.
 * The id of an element is unique within a page
