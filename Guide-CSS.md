@@ -699,3 +699,33 @@ p.two {
 
 ![image](https://github.com/user-attachments/assets/21481967-626a-4437-a35c-ef9975eefcf1)
 
+## White Space
+The white-space property specifies how white-space inside an element is handled.
+
+This example demonstrates how to disable text wrapping inside an element:
+p {
+  white-space: nowrap;
+}
+
+![image](https://github.com/user-attachments/assets/40ad0615-04f1-4e51-822b-0e8afb4e694d)
+
+### White space (ou "espaço em branco") 
+É qualquer espaço vazio entre os elementos ou dentro do conteúdo de um elemento HTML. Ele pode incluir:
+
+* espaços normais ( )
+
+* quebras de linha (enter)
+
+* tabulações (\t)
+
+* múltiplos espaços consecutivos
+
+![image](https://github.com/user-attachments/assets/d74ccde5-0804-48b1-9a33-ea1577769dcc)
+
+* _Mesmo **com vários espaços entre as palavras**, o navegador normalmente** exibe só um espaço**. Isso acontece porque, por padrão, o CSS **trata todos os espaços consecutivos como um único espaço**.
+
+* nowrap não elimina os espaços em branco. Ele apenas impede que o texto quebre de linha automaticamente. Ou seja:
+
+* Os espaços normais (como entre palavras) continuam aparecendo.
+
+* O que não acontece é a quebra de linha automática quando o conteúdo ultrapassa a largura da caixa.
