@@ -159,3 +159,65 @@ When using the **shorthand** property **the order of the property values is:**
 * background-repeat
 * background-attachment
 * background-position
+
+
+## CSS Border Style
+* dotted - Defines a dotted border
+* dashed - Defines a dashed border
+* solid - Defines a solid border
+* double - Defines a double border
+* groove - Defines a 3D grooved border. The effect depends on the border-color value
+* ridge - Defines a 3D ridged border. The effect depends on the border-color value
+* inset - Defines a 3D inset border. The effect depends on the border-color value
+* outset - Defines a 3D outset border. The effect depends on the border-color value
+* none - Defines no border
+* hidden - Defines a hidden border
+
+p.dotted {border-style: dotted;}
+p.dashed {border-style: dashed;}
+p.solid {border-style: solid;}
+p.double {border-style: double;}
+p.groove {border-style: groove;}
+p.ridge {border-style: ridge;}
+p.inset {border-style: inset;}
+p.outset {border-style: outset;}
+p.none {border-style: none;}
+p.hidden {border-style: hidden;}
+p.mix {border-style: dotted dashed solid double;}
+
+![image](https://github.com/user-attachments/assets/a892e186-3217-4af7-9cfc-3b8f1ce82f6a)
+
+## Specific Side Widths
+Pode-se definir tamanhos diferentes para cada lado da borda.
+
+## CSS Border Color
+The border-color property is used to set the color of the four borders.
+
+* name - specify a color name, like "red"
+* HEX - specify a HEX value, like "#ff0000"
+* RGB - specify a RGB value, like "rgb(255,0,0)"
+* HSL - specify a HSL value, like "hsl(0, 100%, 50%)"
+* transparent
+**Note: If border-color is not set, it inherits the color of the element.**
+
+## CSS Border - Shorthand Property
+border-width
+border-style (required)
+border-color
+p {
+  border: 5px solid red;
+}
+
+### ## Left Border:
+p {
+  border-left: 6px solid red;
+}
+![image](https://github.com/user-attachments/assets/42e4ee13-e242-4289-997b-08d0e123ad65)
+
+![image](https://github.com/user-attachments/assets/d635bf52-6142-4ec3-bc62-f4d912c4272b)
+
+## CSS Rounded Borders
+p {
+  border: 2px solid red;
+  border-radius: 5px;
+}
