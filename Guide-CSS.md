@@ -43,3 +43,13 @@ The CSS rule below will affect every HTML element on the page:
 
 ## The CSS rule below will affect every HTML element on the page:
 h1,h2,p{}
+
+
+## Three Ways to Insert CSS
+* External CSS - you can change the look of an entire website by changing just one file! Ex: <link rel="stylesheet" href="mystyle.css">
+
+* Internal CSS - May be used if one single HTML page has a unique style. Is defined inside the <style> element, inside the head section.
+
+* Inline CSS - May be used to apply a unique style for a single element.
+
+_****Tip: An inline style loses many of the advantages of a style sheet (by mixing content with presentation). Use this method sparingly.****_
