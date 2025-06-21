@@ -99,6 +99,23 @@ p.ex4 {
   outline-width: 4px;
 }
 
+## CSS Outline Shorthand
+* outline-width
+* outline-style (required)
+* outline-color
+
+![image](https://github.com/user-attachments/assets/4886ebea-c995-4ca7-a215-d71a57f7f087)
+
+## CSS Outline Offset
+The outline-offset property adds space between an outline and the edge/border of an element. The space between an element and its outline is transparent.
+
+![image](https://github.com/user-attachments/assets/eaf8a3dc-ff50-486d-bf3b-e6e6887ec09a)
+
+![image](https://github.com/user-attachments/assets/c0d4fc25-e583-4a21-a17a-5836417f317f)
+
+![image](https://github.com/user-attachments/assets/407369f9-e85a-4fa6-99cd-205289b2805b)
+
+
 
 ## CSS Selectors
 CSS selectors are used to "find" (or select) the HTML elements you want to style.
