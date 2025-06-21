@@ -411,6 +411,111 @@ Icon reference: https://www.w3schools.com/icons/icons_reference.asp
 
 </body>
 </html>
+
+
+## CSS Links
+![image](https://github.com/user-attachments/assets/2d6e4646-3ed1-4805-aa1d-312d666fb8ae)
+
+links can be styled differently depending on what state they are in.
+
+The four links states are:
+
+* a:link - a normal, unvisited link
+* a:visited - a link the user has visited
+* a:hover - a link when the user mouses over it
+* a:active - a link the moment it is clicked
+
+a:link {
+  color: red;
+}
+
+/* visited link */
+a:visited {
+  color: green;
+}
+
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
+
+##  When setting the style for several link states, there are some order rules:
+
+* a:hover MUST come after a:link and a:visited
+* a:active MUST come after a:hover
+
+## Text-Decoration
+a:link {
+  text-decoration: none;
+}
+
+a:visited {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:active {
+  text-decoration: underline;
+}
+
+## Link Buttons
+a:link, a:visited {
+  background-color: #f44336;
+  color: white;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: red;
+}
+
+Outro ex:
+a:link, a:visited {
+  background-color: white;
+  color: black;
+  border: 2px solid green;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: green;
+  color: white;
+}
+
+## This example demonstrates the different types of cursors (can be useful for links):
+<span style="cursor: auto">auto</span><br>
+<span style="cursor: crosshair">crosshair</span><br>
+<span style="cursor: default">default</span><br>
+<span style="cursor: e-resize">e-resize</span><br>
+<span style="cursor: help">help</span><br>
+<span style="cursor: move">move</span><br>
+<span style="cursor: n-resize">n-resize</span><br>
+<span style="cursor: ne-resize">ne-resize</span><br>
+<span style="cursor: nw-resize">nw-resize</span><br>
+<span style="cursor: pointer">pointer</span><br>
+<span style="cursor: progress">progress</span><br>
+<span style="cursor: s-resize">s-resize</span><br>
+<span style="cursor: se-resize">se-resize</span><br>
+<span style="cursor: sw-resize">sw-resize</span><br>
+<span style="cursor: text">text</span><br>
+<span style="cursor: w-resize">w-resize</span><br>
+<span style="cursor: wait">wait</span>
+
+
 ## CSS Selectors
 CSS selectors are used to "find" (or select) the HTML elements you want to style.
 
