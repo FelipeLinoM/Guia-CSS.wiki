@@ -729,3 +729,38 @@ p {
 * Os espaços normais (como entre palavras) continuam aparecendo.
 
 * O que não acontece é a quebra de linha automática quando o conteúdo ultrapassa a largura da caixa.
+
+## CSS Text Shadow
+In its simplest use, you only specify the horizontal shadow (2px) and the vertical shadow (2px):
+![image](https://github.com/user-attachments/assets/a822b3d8-0af7-4f79-86b5-bebcc89d1fda)
+
+![image](https://github.com/user-attachments/assets/678ed856-7619-43f3-b2dd-44b9ca28541c)
+
+h1 {
+  text-shadow: 2px 2px red;
+}
+
+![image](https://github.com/user-attachments/assets/711547d1-adea-4b68-9b2f-5df98c1f7c84)
+
+h1 {
+  text-shadow: 2px 2px 5px red;
+}
+
+O blur effect (efeito de desfoque) é um efeito visual que faz com que um elemento pareça embaçado, como se estivesse fora de foco — parecido com uma lente de câmera desfocada.
+
+### Para que serve o efeito blur?
+* Criar destaque para um elemento em primeiro plano (desfocando o fundo).
+
+* Dar uma aparência de vidro fosco (glassmorphism).
+
+* Criar transições suaves, sombras ou efeitos visuais modernos.
+
+* Aplicar em imagens, fundos ou textos.
+
+![image](https://github.com/user-attachments/assets/82890b2c-e68f-4536-9a57-c7e6a86861f6)
+h1 {
+  color: white;
+  text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
+}
+
+
