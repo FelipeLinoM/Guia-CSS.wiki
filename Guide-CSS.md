@@ -117,6 +117,27 @@ The outline-offset property adds space between an outline and the edge/border of
 
 
 
+## CSS Fonts
+In CSS there are five generic font families:
+* Serif fonts have a small stroke at the edges of each letter. They create a sense of formality and elegance.
+* Sans-serif fonts have clean lines (no small strokes attached). They create a modern and minimalistic look.
+* Monospace fonts - here all the letters have the same fixed width. They create a mechanical look. 
+* Cursive fonts imitate human handwriting.
+* Fantasy fonts are decorative/playful fonts.
+
+![image](https://github.com/user-attachments/assets/c1ec7282-918b-48df-873e-7fbece00a72b)
+Note: On computer screens, sans-serif fonts are considered easier to read than serif fonts.
+
+EX:
+![image](https://github.com/user-attachments/assets/37df4cf6-1feb-476f-915a-dbe09e77c9b4)
+
+## The CSS font-family Property
+Tip: The font-family property should hold several font names as a "fallback" system, to ensure maximum compatibility between browsers/operating systems. Start with the font you want, and end with a generic family (to let the browser pick a similar font in the generic family, if no other fonts are available). The font names should be separated with a comma.
+
+EX:
+![image](https://github.com/user-attachments/assets/9346a797-9300-4237-9092-6634fedfa52e)
+
+
 ## CSS Selectors
 CSS selectors are used to "find" (or select) the HTML elements you want to style.
 
