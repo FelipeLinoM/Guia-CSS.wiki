@@ -66,3 +66,12 @@ So, an inline style has the highest priority, and will override external and int
 ## HTML and CSS Comments
 CSS: /* Set text color to red */
 HTML: <!-- These paragraphs will be red -->
+
+
+## CSS Colors
+* Color Names
+* Background Color
+* Text Color
+* Border Color
+
+* CSS Color Values: Can also be specified using RGB values, HEX values, HSL values, RGBA values, and HSLA values.
