@@ -337,6 +337,27 @@ h1.c {font-family: "Trirong", serif;}
 
 ### _**Note: Requesting multiple fonts may slow down your web pages! So be careful about that.**_
 
+## CSS Great Font Pairings
+Great font pairings are essential to great design.
+
+Here are some basic rules to create great font pairings:
+* 1. Complement
+* 2. Use Font Superfamilies
+* 3. Contrast is King
+* 4. Choose Only One Boss
+
+## Font ShortLand
+
+The font property is a shorthand property for:
+* font-style
+* font-variant
+* font-weight
+* font-size/line-height
+* font-family
+
+![image](https://github.com/user-attachments/assets/21dc3891-7a9e-4038-9274-6a447c5f1b4c)
+
+
 ## CSS Selectors
 CSS selectors are used to "find" (or select) the HTML elements you want to style.
 
