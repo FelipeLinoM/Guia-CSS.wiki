@@ -504,3 +504,198 @@ p {
 ![image](https://github.com/user-attachments/assets/a18246f3-91d4-4168-a55b-2bd914a5ca1c)
 
 ![image](https://github.com/user-attachments/assets/7ab7468b-f965-48b5-8b46-0a0e91a51ef2)
+
+## CSS Text Decoration
+* text-decoration-line
+* text-decoration-color
+* text-decoration-style
+* text-decoration-thickness
+* text-decoration
+
+### Add a Decoration Line to Text
+h1 {
+  text-decoration-line: overline;
+}
+
+h2 {
+  text-decoration-line: line-through;
+}
+
+h3 {
+  text-decoration-line: underline;
+}
+
+p {
+  text-decoration-line: overline underline;
+}
+
+![image](https://github.com/user-attachments/assets/51fd097d-56af-4133-b68f-601ce30c3939)
+
+**Note:** It is not recommended to underline text that is not a link, as this often confuses the reader.
+
+### Specify a Color for the Decoration Line
+h1 {
+  text-decoration-line: overline;
+  text-decoration-color: red;
+}
+
+h2 {
+  text-decoration-line: line-through;
+  text-decoration-color: blue;
+}
+
+h3 {
+  text-decoration-line: underline;
+  text-decoration-color: green;
+}
+
+p {
+  text-decoration-line: overline underline;
+  text-decoration-color: purple;
+
+### Specify a Style for the Decoration Line
+h1 {
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+}
+
+h2 {
+  text-decoration-line: underline;
+  text-decoration-style: double;
+}
+
+h3 {
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+}
+
+p.ex1 {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+}
+
+p.ex2 {
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+}
+
+p.ex3 {
+  text-decoration-line: underline;
+  text-decoration-color: red;
+  text-decoration-style: wavy;
+}
+
+![image](https://github.com/user-attachments/assets/67d1bfa8-c470-4fbb-a117-93c310aacb37)
+
+### Specify the Thickness for the Decoration Line
+h1 {
+  text-decoration-line: underline;
+  text-decoration-thickness: auto;
+}
+
+h2 {
+  text-decoration-line: underline;
+  text-decoration-thickness: 5px;
+}
+
+h3 {
+  text-decoration-line: underline;
+  text-decoration-thickness: 25%;
+}
+
+p {
+  text-decoration-line: underline;
+  text-decoration-color: red;
+  text-decoration-style: double;
+  text-decoration-thickness: 5px;
+}
+![image](https://github.com/user-attachments/assets/a696e1aa-6361-47d5-b11a-d8c77145ff4d)
+
+## The Shorthand Property
+
+* text-decoration-line (required)
+* text-decoration-color (optional)
+* text-decoration-style (optional)
+* text-decoration-thickness (optional)
+
+h1 {
+  text-decoration: underline;
+}
+
+h2 {
+  text-decoration: underline red;
+}
+
+h3 {
+  text-decoration: underline red double;
+}
+
+p {
+  text-decoration: underline red double 5px;
+}
+
+## Text Transformation
+p.uppercase {
+  text-transform: uppercase;
+}
+
+p.lowercase {
+  text-transform: lowercase;
+}
+
+p.capitalize {
+  text-transform: capitalize;
+}
+
+![image](https://github.com/user-attachments/assets/50bf457e-78b0-4186-b3da-55ddd24d902e)
+
+## Text Spacing
+
+* text-indent
+* letter-spacing
+* line-height
+* word-spacing
+* white-space
+* Text Indentation
+
+## The text-indent property is used to specify the indentation of the first line of a text:
+p {
+  text-indent: 50px;
+}
+
+![image](https://github.com/user-attachments/assets/f4eae592-ce65-4934-8afa-079c6348486e)
+
+## Letter Spacing
+h1 {
+  letter-spacing: 5px;
+}
+
+h2 {
+  letter-spacing: -2px;
+}
+![image](https://github.com/user-attachments/assets/dfd8ecf2-e776-4f37-912c-0eb61e1c71ef)
+
+## Line Height
+The line-height property is used to specify the space between lines:
+
+p.small {
+  line-height: 0.8;
+}
+
+p.big {
+  line-height: 1.8;
+}
+
+![image](https://github.com/user-attachments/assets/f6d98784-7614-44e3-a878-eb489b4764b3)
+
+## Word Spacing
+p.one {
+  word-spacing: 10px;
+}
+
+p.two {
+  word-spacing: -2px;
+}
+
+![image](https://github.com/user-attachments/assets/21481967-626a-4437-a35c-ef9975eefcf1)
+
