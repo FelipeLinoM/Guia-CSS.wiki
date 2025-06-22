@@ -594,6 +594,55 @@ ul {
 * **Note: An id name cannot start with a number!**
 
 
+## CSS Tables
+### Table Borders
+table, th, td {
+  border: 1px solid;
+}
+
+### Full-Width Table
+table {
+  width: 100%;
+}
+
+
+## Double Borders
+Notice that the table in the examples above have double borders. This is because both the table and the <th> and <td> elements have separate borders.
+
+### The border-collapse property sets whether the table borders should be collapsed into a single border:
+
+table {
+  border-collapse: collapse;
+}
+
+## Vertical Alignment
+
+![image](https://github.com/user-attachments/assets/b32a914e-c0d1-4a14-8012-6f5f55da071b)
+
+<style>
+table, td, th {
+  border: 1px solid black;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td {
+  height: 50px;
+  vertical-align: bottom;
+}
+
+</style>
+
+![image](https://github.com/user-attachments/assets/e1608c98-c8a8-48ca-a150-bdb245a6b341)
+
+![image](https://github.com/user-attachments/assets/17ce10d1-b3ff-42a2-a0b5-653d0185b27f)
+
+tr:hover {background-color: coral;}
+
+
 ## The CSS class Selector
 To select elements with a specific class, write a period (.) character, followed by the class name.
 Note: A class name cannot start with a number!
