@@ -116,6 +116,64 @@ The outline-offset property adds space between an outline and the edge/border of
 ![image](https://github.com/user-attachments/assets/407369f9-e85a-4fa6-99cd-205289b2805b)
 
 
+## CSS Layout - The display Property
+* is used to specify how an element is shown on a web page.
+* The default display value for most elements is block or inline.
+* The display property is used to change the default display behavior of HTML elements.
+
+## Block-level Elements
+A block-level element ALWAYS** starts on a new line and takes up the full width available** (**stretches out to the left and right **as far as it can).
+
+![image](https://github.com/user-attachments/assets/3b2b12c8-1905-4c87-8a6e-45635d5e73a5)
+
+Ex:
+* <div>
+* <h1> - <h6>
+* <p>
+* <form>
+* <header>
+* <footer>
+* <section>
+
+## Inline Elements
+An inline element DOES NOT start on a new line and only takes up as much width as necessary.
+
+![image](https://github.com/user-attachments/assets/39dd7af6-0e0c-44bc-b430-780d6028a4d4)
+* <span>
+* <a>
+* <img>
+
+## The display Property Values
+https://www.w3schools.com/css/css_display_visibility.asp
+
+## Override The Default Display Value
+A common example is making inline <li> elements for horizontal menus:
+li {
+  display: inline;
+}
+
+**"A propriedade display muda apenas a forma como o elemento é exibido, mas não muda o tipo original dele. Por isso, um elemento originalmente inline (como um <span>) mesmo com display: block, ainda não pode conter blocos como <div> dentro dele."**
+
+* Mesmo que você use display: block em um elemento inline, como <span>, o navegador ainda trata ele como um inline por dentro, ou seja:
+
+* Ele não aceita elementos block dentro dele, como <div>, <section>, etc.
+
+* Isso pode causar erros de validação ou até quebrar o layout em alguns navegadores.
+
+Um <span> com display: block não vira um <div>.
+
+## Hide an Element - display:none or visibility:hidden?
+h1.hidden {
+  display: none;
+}
+
+h1.hidden {
+  visibility: hidden;
+}
+
+### visibility:hidden; also hides an element.
+However, the element **will still take up the same space as before**. The element will be hidden, but still affect the layout:
+
 
 ## CSS Fonts
 In CSS there are five generic font families:
@@ -641,6 +699,20 @@ td {
 ![image](https://github.com/user-attachments/assets/17ce10d1-b3ff-42a2-a0b5-653d0185b27f)
 
 tr:hover {background-color: coral;}
+
+
+## Striped Tables
+For zebra-striped tables, use the nth-child() selector and add a background-color to all even (or odd) table rows:
+tr:nth-child(even) {background-color: #f2f2f2;}
+
+
+## CSS Responsive Table
+A responsive table will display a horizontal scroll bar if the screen is too small to display the full content:
+
+![image](https://github.com/user-attachments/assets/ea7670f0-2072-4995-bf34-875028b72f02)
+
+Add a container element (like <div>) with overflow-x:auto around the <table> element to make it responsive:
+**Note:** In OS X Lion (on Mac), scrollbars are hidden by default and only shown when being used (even though "overflow:scroll" is set).
 
 
 ## The CSS class Selector
