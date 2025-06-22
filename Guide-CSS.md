@@ -331,7 +331,22 @@ You can easily create three floating boxes side by side. However, when you add s
 
 ![image](https://github.com/user-attachments/assets/27badc3d-bd8b-45a5-bee9-226b5836d09a)
 
+Equal Height Boxes
 ![image](https://github.com/user-attachments/assets/aa48f262-c900-43e2-806b-ffbceba2caf6)
+
+However, this is not very flexible. It is ok if you can guarantee that the boxes will always have the same amount of content in them. But many times, the content is not the same. If you try the example above on a mobile phone, you will see that the second box's content will be displayed outside of the box. This is where CSS3 Flexbox comes in handy - as it can automatically stretch boxes to be as long as the longest box:
+
+![image](https://github.com/user-attachments/assets/9a0bcbf6-3617-4779-ba7a-d1a347bdb88c)
+
+
+## The display: inline-block Value
+Compared to display: inline, the major difference is that display: inline-block allows to set a width and height on the element.
+
+Compared to display: block, the major difference is that display: inline-block does not add a line-break after the element, so the element can sit next to other elements.
+
+![image](https://github.com/user-attachments/assets/56abe5cf-b96a-45ff-ae48-09ffce52bc79)
+
+![image](https://github.com/user-attachments/assets/e14d750b-ce54-4efc-8e88-d2f10d35f458)
 
 
 
