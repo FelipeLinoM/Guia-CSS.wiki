@@ -227,6 +227,83 @@ div.fixed {
 
 ### Note: You must specify at least one of top, right, bottom or left for sticky positioning to work.
 
+## The z-index property specifies the stack order of an element.
+
+* (which element should be placed in front of, or behind, the others).
+* An element can have a positive or negative stack order:
+
+**Note: z-index only works on [positioned elements](position: absolute, position: relative, position: fixed, or position: sticky) and [flex items] (elements that are direct children of display: flex elements).**
+
+
+## The CSS overflow property controls what happens to content that is too big to fit into an area.
+The overflow property has the following values:
+
+* visible - Default. The overflow is not clipped. The content renders outside the element's box
+* hidden - The overflow is clipped, and the rest of the content will be invisible
+* scroll - The overflow is clipped, and a scrollbar is added to see the rest of the content
+* auto - Similar to scroll, but it adds scrollbars only when necessary
+
+**Note:** The **overflow property only works for block elements with a specified height.**
+**Note:** In OS X Lion (on Mac), scrollbars are hidden by default and only shown when being used (even though "overflow:scroll" is set).
+
+div {
+  width: 200px;
+  height: 65px;
+  background-color: coral;
+  overflow: visible;
+}
+
+
+![image](https://github.com/user-attachments/assets/d18f9c08-bbba-4cb6-a838-10293f67c589)
+
+overflow: hidden;
+![image](https://github.com/user-attachments/assets/6b1e5d3d-7ff9-43d0-aa0e-cdea7cc7d5ac)
+
+![image](https://github.com/user-attachments/assets/b028f8a5-263c-4bcc-911d-75c781cebbc4)
+
+![image](https://github.com/user-attachments/assets/7ff09622-d63c-41bc-89db-df81f029b32f)
+
+
+div {
+  overflow-x: hidden; /* Hide horizontal scrollbar */
+  overflow-y: scroll; /* Add vertical scrollbar */
+}
+
+![image](https://github.com/user-attachments/assets/b8b7bad8-3ce8-427c-98f2-11c3ff94de37)
+
+
+## CSS Layout - float and clear
+
+* left - The element floats to the left of its container
+* right - The element floats to the right of its container
+* none - The element does not float (will be displayed just where it occurs in the text). This is default
+* inherit - The element inherits the float value of its parent
+
+![image](https://github.com/user-attachments/assets/7bd3b2a0-de12-48d1-8e0a-c81439fb5146)
+
+![image](https://github.com/user-attachments/assets/21a9af61-fbbe-4428-acd8-ea373a74b5c7)
+
+![image](https://github.com/user-attachments/assets/6887573a-234a-4aa8-ba63-ec3edde81d65)
+
+## clear and clearfix
+The clear property specifies what should happen with the element that is next to a floating element.
+
+* none - The element is not pushed below left or right floated elements. This is default
+* left - The element is pushed below left floated elements
+* right - The element is pushed below right floated elements
+* both - The element is pushed below both left and right floated elements
+* inherit - The element inherits the clear value from its parent
+
+## The clearfix Hack
+If a floated element is taller than the containing element, it will "overflow" outside of its container. We can then add a clearfix hack to solve this problem:
+
+![image](https://github.com/user-attachments/assets/84b8b7a5-93aa-43e8-96d3-25c852d0b8b9)
+
+![image](https://github.com/user-attachments/assets/8be9851d-8e59-4b27-8844-492b09faa12d)
+
+![image](https://github.com/user-attachments/assets/591f74d0-0e26-420f-9e58-6cf32aba181f)
+
+
 
 ## CSS Fonts
 In CSS there are five generic font families:
