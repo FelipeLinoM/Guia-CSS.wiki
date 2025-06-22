@@ -816,6 +816,8 @@ Simple selectors (select elements based on name, id, class)
 
 
 
+
+
 ## CSS Lists
 * unordered lists (<ul>) - the list items are marked with bullets
 * ordered lists (<ol>) - the list items are marked with numbers or letters
@@ -1571,3 +1573,14 @@ h1 {
   color: white;
   text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
 }
+
+
+## CSS Combinators
+A combinator is something that explains the relationship between the selectors.
+* Descendant combinator (space)
+* Child combinator (>)
+* Next sibling combinator (+)
+* Subsequent-sibling combinator (~)
+
+### Descendant Combinator
+The following example selects all <p> elements inside <div> elements: 
