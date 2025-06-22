@@ -122,26 +122,19 @@ The outline-offset property adds space between an outline and the edge/border of
 * The display property is used to change the default display behavior of HTML elements.
 
 ## Block-level Elements
-A block-level element ALWAYS** starts on a new line and takes up the full width available** (**stretches out to the left and right **as far as it can).
+A block-level element ALWAYS starts on a new line and takes up the full width available  (stretches out to the left and right as far as it can).
 
 ![image](https://github.com/user-attachments/assets/3b2b12c8-1905-4c87-8a6e-45635d5e73a5)
 
-Ex:
-* <div>
-* <h1> - <h6>
-* <p>
-* <form>
-* <header>
-* <footer>
-* <section>
+![image](https://github.com/user-attachments/assets/4e10294b-95a3-4db2-a1e2-868ca1893b8d)
 
 ## Inline Elements
 An inline element DOES NOT start on a new line and only takes up as much width as necessary.
 
 ![image](https://github.com/user-attachments/assets/39dd7af6-0e0c-44bc-b430-780d6028a4d4)
-* <span>
-* <a>
-* <img>
+
+![image](https://github.com/user-attachments/assets/70b2877d-11a2-4f7b-9fbc-883beec068e5)
+
 
 ## The display Property Values
 https://www.w3schools.com/css/css_display_visibility.asp
