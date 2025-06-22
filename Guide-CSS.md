@@ -1,3 +1,21 @@
+✅ Resumo dos pilares essenciais do CSS
+🧱 Box Model
+
+🧭 Display + Position + Z-index
+
+🔁 Fluxo do layout (normal, float, flex, grid)
+
+⚖️ Especificidade e cascata
+
+📱 Responsividade
+
+🧬 Herança e escopo
+
+🧩 Componentização moderna
+
+✨ Efeitos e transições (opcional, depois)
+
+
 ## # What is CSS?
 CSS is use to style an HTML document,how HTML elements should be displayed on screen, paper, or in other media.
 
@@ -302,6 +320,19 @@ If a floated element is taller than the containing element, it will "overflow" o
 ![image](https://github.com/user-attachments/assets/8be9851d-8e59-4b27-8844-492b09faa12d)
 
 ![image](https://github.com/user-attachments/assets/591f74d0-0e26-420f-9e58-6cf32aba181f)
+
+**The overflow: **auto clearfix works well as long as you are able to keep control of your margins and padding (else you might see scrollbars). The new, modern clearfix hack however, is safer to use, and the following code is used for most webpages:
+
+![image](https://github.com/user-attachments/assets/975b795c-52bb-48af-a71c-e4ac4f6ccc7a)
+
+## What is box-sizing?
+
+You can easily create three floating boxes side by side. However, when you add something that enlarges the width of each box (e.g. padding or borders), the box will break. The box-sizing property allows us to include the padding and border in the box's total width (and height), making sure that the padding stays inside of the box and that it does not break.
+
+![image](https://github.com/user-attachments/assets/27badc3d-bd8b-45a5-bee9-226b5836d09a)
+
+![image](https://github.com/user-attachments/assets/aa48f262-c900-43e2-806b-ffbceba2caf6)
+
 
 
 
