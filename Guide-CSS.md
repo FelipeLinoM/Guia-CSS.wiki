@@ -349,6 +349,56 @@ Compared to display: block, the major difference is that display: inline-block d
 ![image](https://github.com/user-attachments/assets/e14d750b-ce54-4efc-8e88-d2f10d35f458)
 
 
+## Horizontal & Vertical Align
+
+![image](https://github.com/user-attachments/assets/495988c5-72f5-4501-84ab-8d81cacad1e0)
+**Note: Center aligning has no effect if the width property is not set (or set to 100%).**
+
+### Center Align Text
+To just center the text inside an element, use text-align: center;
+
+## Center an Image
+To center an image, set left and right margin to auto and make it into a block element:
+
+![image](https://github.com/user-attachments/assets/d9645166-bbd9-4a0a-a885-27030d398d22)
+
+❌ Não, elementos inline não podem ser centralizados com margin: auto,
+porque margin: auto só funciona com elementos que aceitam width — e elementos inline não aceitam width nem margin-top/bottom.
+
+
+## Center Vertically - Using padding
+There are many ways to center an element vertically in CSS. A simple solution is to use top and bottom padding:
+
+![image](https://github.com/user-attachments/assets/b47c707e-d72a-4546-80ca-eda13a07c821)
+
+![image](https://github.com/user-attachments/assets/a0b9b68c-ac99-4d1f-b785-de9f4ccfb887)
+
+![image](https://github.com/user-attachments/assets/00f825ae-45d6-4fd9-83ad-896c4eb2f3ad)
+
+### To center both vertically and horizontally, use padding and text-align: center:
+
+![image](https://github.com/user-attachments/assets/6878b05d-65e1-4421-84b8-c9ea6e0e7412)
+
+## Center Vertically - Using line-height
+Another trick is to use the line-height property with a value that is equal to the height property:
+![image](https://github.com/user-attachments/assets/f8adea87-ea84-481a-b22b-aa9b17903a89)
+
+## Center Vertically - Using Flexbox
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  border: 3px solid green;
+}
+
+
+## center Vertically - Using position & transform
+
+![image](https://github.com/user-attachments/assets/67fbaace-35b7-489e-bdda-0dcb8d1e606f)
+
+![image](https://github.com/user-attachments/assets/336bc2fe-7fc1-4da5-bdf0-cdc55384e9b2)
 
 
 ## CSS Fonts
