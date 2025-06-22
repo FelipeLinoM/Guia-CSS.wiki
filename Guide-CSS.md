@@ -175,6 +175,66 @@ h1.hidden {
 However, the element **will still take up the same space as before**. The element will be hidden, but still affect the layout:
 
 
+## CSS Layout - The position Property
+There are five different position values:
+
+* static
+* relative
+* fixed
+* absolute
+* sticky
+
+## position: static;
+Elements are then positioned using the top, bottom, left, and right properties. However, _these properties will not work unless the position property is set first_.
+
+* HTML elements are positioned static by default.
+
+* Static positioned elements are not affected by the top, bottom, left, and right properties.
+
+* An element with position: static; is not positioned in any special way; it is always positioned according to the normal flow of the page
+
+
+## position: relative;
+*  is positioned relative to its normal position.
+
+* Setting the top, right, bottom, and left properties of a relatively-positioned element will cause it to be adjusted away from its normal position. Other content will not be adjusted to fit into any gap left by the element.
+
+
+## position: fixed;
+* An element with position: fixed; is positioned relative to the viewport, which means it always stays in the same place even if the page is scrolled. 
+
+* The top, right, bottom, and left properties are used to position the element.
+
+* A fixed element does not leave a gap in the page where it would normally have been located.
+div.fixed {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 300px;
+  border: 3px solid #73AD21;
+}
+
+## position: absolute;
+* An element with position: absolute; is positioned relative to the nearest positioned ancestor (instead of positioned relative to the viewport, like fixed).
+
+* However; if an absolute positioned element has no positioned ancestors, it uses the document body, and moves along with page scrolling.
+
+* Note: Absolute positioned elements are removed from the normal flow, and can overlap elements.
+
+![image](https://github.com/user-attachments/assets/562d7d1f-f8e3-4a99-a0d1-ccc8df34d627)
+
+## position: sticky;
+* An element with position: sticky; is positioned based on the user's scroll position.
+
+* A sticky element toggles between relative and fixed, depending on the scroll position. It is positioned relative until a given offset position is met in the viewport - then it "sticks" in place (like position:fixed).
+
+![image](https://github.com/user-attachments/assets/7d36fcd8-dc68-4177-b149-fe0b630bf959)
+
+![image](https://github.com/user-attachments/assets/0473bc6e-57fc-4401-b2a6-4ee79fdb613e)
+
+### Note: You must specify at least one of top, right, bottom or left for sticky positioning to work.
+
+
 ## CSS Fonts
 In CSS there are five generic font families:
 * Serif fonts have a small stroke at the edges of each letter. They create a sense of formality and elegance.
@@ -1038,6 +1098,13 @@ This causes the element to maintain its actual width; if you increase the paddin
 * In this situation, using max-width will improve the browser's handling of small windows.
 
 * Tip:** Drag the browser window to smaller than 500px wide**, to see the difference between the two divs!
+
+![image](https://github.com/user-attachments/assets/9b9aeb59-cf52-4f68-8b7c-d31407f49644)
+
+* Note: The problem with the <div> above occurs when the browser window is smaller than the width of the element. The browser then adds a horizontal scrollbar to the page.
+
+* Using max-width instead, in this situation, will improve the browser's handling of small windows. This is important when making a site usable on small devices:
+
 
 ## CSS Text
 ### Text Color
