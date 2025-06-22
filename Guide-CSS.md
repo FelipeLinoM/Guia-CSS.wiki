@@ -1583,4 +1583,35 @@ A combinator is something that explains the relationship between the selectors.
 * Subsequent-sibling combinator (~)
 
 ### Descendant Combinator
-The following example selects all <p> elements inside <div> elements: 
+The descendant combinator matches all elements that are descendants of a specified element.
+![image](https://github.com/user-attachments/assets/58e4112c-ea8e-4e16-9ba5-572460eb676f)
+
+## Child Combinator (>)
+The following example selects all <p> elements that are children of a <div> element:
+
+![image](https://github.com/user-attachments/assets/78f2b823-0b4f-4cb4-a7b4-4e6661c682db)
+
+![image](https://github.com/user-attachments/assets/834bbab1-9dec-4ac0-a137-c4b2c60dfcf4)
+
+## Next Sibling Combinator (+)
+* The next sibling combinator is used to select an element that is directly after another specific element.
+
+* Sibling elements must have the same parent element, and "adjacent" means "immediately following".
+
+* The following example selects the first <p> element that are placed immediately after <div> elements:
+
+![image](https://github.com/user-attachments/assets/fa59b3ca-98d6-4557-a0a1-f767f673662b)
+
+![image](https://github.com/user-attachments/assets/88de8e42-ab43-4de0-88eb-a1245dd48f19)
+
+## Subsequent-sibling Combinator (~)
+The subsequent-sibling combinator selects all elements that are next siblings of a specified element.
+
+![image](https://github.com/user-attachments/assets/431b6aca-9a12-4afd-a1ba-34b5481bbd0f)
+
+![image](https://github.com/user-attachments/assets/97dba822-cc7c-4385-ad97-5d2dc53f0942)
+
+![image](https://github.com/user-attachments/assets/1ae583b6-157e-4806-82de-f9f2befab036)
+
+
+
