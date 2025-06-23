@@ -1767,6 +1767,14 @@ The ::marker pseudo-element selects the markers of list items.
 
 ![image](https://github.com/user-attachments/assets/60a6eca5-3b84-40a8-9a93-3154237fbbe7)
 
+## CSS - The ::selection Pseudo-element
+The ::selection pseudo-element matches the portion of an element that is selected by a user.
+
+The following CSS properties can be applied to ::selection: color, background, cursor, and outline.
+
+![image](https://github.com/user-attachments/assets/017f3fc4-88a0-4156-b3ed-a0db24f47a45)
+
+
 
 ## CSS Math Functions
 
