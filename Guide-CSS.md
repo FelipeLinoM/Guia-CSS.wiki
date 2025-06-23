@@ -1651,6 +1651,51 @@ The subsequent-sibling combinator selects all elements that are next siblings of
 
 ![image](https://github.com/user-attachments/assets/1ae583b6-157e-4806-82de-f9f2befab036)
 
+## What are Pseudo-classes?
+
+A pseudo-class is used to define a special state of an element.
+
+* Style an element when a user moves the mouse over it
+* Style visited and unvisited links differently
+* Style an element when it gets focus
+* Style valid/invalid/required/optional form elements
+
+![image](https://github.com/user-attachments/assets/bd3ee52c-bd12-4ccb-96c9-1633b033cf46)
+
+![image](https://github.com/user-attachments/assets/81314c59-949e-4a85-bca3-a0537cf17ab0)
+
+**Note:** a:hover MUST come after a:link and a:visited in the CSS definition in order to be effective! a:active MUST come after a:hover in the CSS definition in order to be effective! Pseudo-class names are not case-sensitive.
+
+## Pseudo-classes and HTML Classes
+Pseudo-classes can be combined with HTML classes:
+
+![image](https://github.com/user-attachments/assets/302215a7-3b9c-4657-a1f6-9f3cb6abe6fc)
+
+## Hover on div
+An example of using the :hover pseudo-class on a div element:
+
+![image](https://github.com/user-attachments/assets/55b9d857-0b9b-4d60-9033-2c91ac062a45)
+
+## Simple Tooltip Hover
+
+![image](https://github.com/user-attachments/assets/edc467ae-ac2e-4a2f-bf76-461402e08ff5)
+
+## The :first-child Pseudo-class
+specified element that is the first child of another element.
+
+![image](https://github.com/user-attachments/assets/e441d32f-c153-42ce-a60e-bce5eee7ca7f)
+
+![image](https://github.com/user-attachments/assets/123464fe-5d55-424e-bd66-fff1a1ee4b73)
+
+![image](https://github.com/user-attachments/assets/81a67d77-9bd1-47a0-aa5f-5cf79ceb742a)
+
+## The :lang Pseudo-class
+The :lang pseudo-class allows you to define special rules for different languages.
+
+In the example below, :lang defines the quotation marks for <q> elements with lang="no":
+
+![image](https://github.com/user-attachments/assets/a11e9a19-c225-4350-9230-705d45deaacc)
+
 
 ## CSS Math Functions
 
