@@ -1775,6 +1775,42 @@ The following CSS properties can be applied to ::selection: color, background, c
 ![image](https://github.com/user-attachments/assets/017f3fc4-88a0-4156-b3ed-a0db24f47a45)
 
 
+## CSS [attribute] Selector
+
+![image](https://github.com/user-attachments/assets/864a14bc-d16b-4c1c-804d-89bd4a9f3d37)
+
+## CSS [attribute="value"] Selector
+
+![image](https://github.com/user-attachments/assets/ebdd36a8-b133-406f-a443-a2857caa8911)
+
+## CSS [attribute~="value"] Selector
+
+![image](https://github.com/user-attachments/assets/f18a696e-f7bb-446f-990e-9a81f67ada26)
+
+## CSS [attribute|="value"] Selector
+The [attribute|="value"] selector is used to select elements with the specified attribute, whose value can be exactly the specified value, or the specified value followed by a hyphen (-).
+
+## Note: The value has to be a whole word, either alone, like class="top", or followed by a hyphen( - ), like class="top-text".
+
+![image](https://github.com/user-attachments/assets/e280a04d-a838-4060-979c-209f6847def8)
+
+## CSS [attribute$="value"] Selector
+selector is used to select elements whose attribute value ends with a specified value.
+
+![image](https://github.com/user-attachments/assets/0a78a34c-7a58-4a44-84e3-d2ca227e97fd)
+
+## CSS [attribute*="value"] Selector
+The [attribute*="value"] selector is used to select elements whose attribute value contains a specified value.
+
+The following example selects all elements with a class attribute value that contains "te":
+Note: The value does not have to be a whole word!  
+
+![image](https://github.com/user-attachments/assets/4c19a169-dd33-44c9-a45a-a7ec5a3ff93b)
+
+## Styling Forms
+
+![image](https://github.com/user-attachments/assets/ec1064f9-9f3e-4873-ac93-e8e1cd1b295b)
+
 
 ## CSS Math Functions
 
