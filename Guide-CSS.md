@@ -1812,6 +1812,35 @@ Note: The value does not have to be a whole word!
 ![image](https://github.com/user-attachments/assets/ec1064f9-9f3e-4873-ac93-e8e1cd1b295b)
 
 
+## Automatic Numbering With Counters
+To work with CSS counters we will use the following properties:
+
+![image](https://github.com/user-attachments/assets/b6755721-0816-44b3-9a8c-f87d75fd2e9b)
+
+
+* counter-reset - Creates or resets a counter
+* counter-increment - Increments a counter value
+* content - Inserts generated content
+* counter() or counters() function - Adds the value of a counter to an element
+
+![image](https://github.com/user-attachments/assets/909171c5-27bd-43cd-84c1-ad3b6ebdef8f)
+
+![image](https://github.com/user-attachments/assets/a640c172-0e41-49d2-826f-591c4f50a2f4)
+
+
+## Nesting Counters
+
+![image](https://github.com/user-attachments/assets/1954f764-0c95-4661-b174-44fd9f60c4f4)
+
+![image](https://github.com/user-attachments/assets/80f16711-e657-4c10-84b8-880044052517)
+
+![image](https://github.com/user-attachments/assets/bb6de242-0618-4b9a-ada6-fce852a8b393)
+
+![image](https://github.com/user-attachments/assets/3ac3cb05-06b1-4408-ab97-31579008a977)
+
+
+
+
 ## CSS Math Functions
 
 The CSS math functions allow mathematical expressions to be used as property values.
