@@ -167,7 +167,7 @@ li {
 
 * Mesmo que você use display: block em um elemento inline, como <span>, o navegador ainda trata ele como um inline por dentro, ou seja:
 
-* Ele não aceita elementos block dentro dele, como <div>, <section>, etc.
+/* Ele não aceita elementos block dentro dele, como <div>, <section>, etc */
 
 * Isso pode causar erros de validação ou até quebrar o layout em alguns navegadores.
 
