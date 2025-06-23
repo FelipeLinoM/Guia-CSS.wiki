@@ -1696,6 +1696,77 @@ In the example below, :lang defines the quotation marks for <q> elements with la
 
 ![image](https://github.com/user-attachments/assets/a11e9a19-c225-4350-9230-705d45deaacc)
 
+## What are Pseudo-Elements?
+A CSS pseudo-element is used to style specific parts of an element.
+
+For example, it can be used to:
+
+* Style the first letter or line, of an element
+* Insert content before or after an element
+* Style the markers of list items
+* Style the viewbox behind a dialog box
+
+## The ::first-line Pseudo-element
+
+![image](https://github.com/user-attachments/assets/3d6dc9ab-82fc-451a-9419-fd920e6d233c)
+
+![image](https://github.com/user-attachments/assets/69afe5c9-c851-4d9e-845f-d3efe6c9dbf2)
+
+
+**Note:** The ::first-line pseudo-element can only be applied **to block-level elements.**
+
+The following properties apply to the ::first-line pseudo-element:
+
+## font properties
+## color properties
+## background properties
+## word-spacing
+## letter-spacing
+## text-decoration
+## vertical-align
+## text-transform
+## line-height
+## clear
+
+
+## The ::first-letter Pseudo-element
+
+![image](https://github.com/user-attachments/assets/1583e366-58ba-44f1-a9b5-b18c259b435d)
+
+Note: The ::first-letter pseudo-element can only be applied to block-level elements.
+
+The following properties apply to the ::first-letter pseudo- element: 
+
+* font properties
+* color properties 
+* background properties
+* margin properties
+* padding properties
+* border properties
+* text-decoration
+* vertical-align (only if "float" is "none")
+* text-transform
+* line-height
+* float
+* clear
+
+## Multiple Pseudo-elements
+
+![image](https://github.com/user-attachments/assets/ee4a75c9-5c72-4c9d-b225-9e4bdc09aa59)
+
+## CSS - The ::before Pseudo-element
+
+![image](https://github.com/user-attachments/assets/a912a87d-0353-414e-8c15-05fee32d977f)
+
+## CSS - The ::after Pseudo-element
+
+![image](https://github.com/user-attachments/assets/7917a644-038f-4374-843b-0fcc18a3b31c)
+
+## CSS - The ::marker Pseudo-element
+The ::marker pseudo-element selects the markers of list items.
+
+![image](https://github.com/user-attachments/assets/60a6eca5-3b84-40a8-9a93-3154237fbbe7)
+
 
 ## CSS Math Functions
 
