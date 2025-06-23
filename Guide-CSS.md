@@ -1652,4 +1652,27 @@ The subsequent-sibling combinator selects all elements that are next siblings of
 ![image](https://github.com/user-attachments/assets/1ae583b6-157e-4806-82de-f9f2befab036)
 
 
+## CSS Math Functions
+
+The CSS math functions allow mathematical expressions to be used as property values.
+
+Calc: (+ - * /)
+
+![image](https://github.com/user-attachments/assets/1481fd8a-0435-4519-b272-06a100b6b4cf)
+
+![image](https://github.com/user-attachments/assets/6e3bbde0-ce79-4167-b4e1-575ffc6c501c)
+
+## The max() Function
+
+Required. A list of comma-separated values - where the largest value is chosen
+
+![image](https://github.com/user-attachments/assets/ac55a832-4b7a-488c-9cbd-1c5219637b1e)
+
+![image](https://github.com/user-attachments/assets/2e484f91-a627-4f19-8f90-6e97c5cd8395)
+
+## The min() Function
+
+The min() function uses the smallest value, from a comma-separated list of values, as the property value.
+
+![image](https://github.com/user-attachments/assets/869d5c00-4a7c-441e-86a3-997a35b74ba8)
 
