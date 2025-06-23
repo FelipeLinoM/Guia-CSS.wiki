@@ -15,6 +15,51 @@
 
 ✨ Efeitos e transições (opcional, depois)
 
+## Content
+The layout in this section, often depends on the target users. The most common layout is one (or combining them) of the following:
+
+1-column (often used for mobile browsers)
+2-column (often used for tablets and laptops)
+3-column layout (only used for desktops)
+
+![image](https://github.com/user-attachments/assets/980fdde8-7016-47ca-a8fe-d5782cd7f27e)
+
+![image](https://github.com/user-attachments/assets/e2778c44-2f0a-4eec-abd3-f3661e93c146)
+
+* Tip: To create a 2-column layout, change the width to 50%. To create a 4-column layout, use 25%, etc.
+
+* Tip: Do you wonder how the @media rule works? [Read more about it in our CSS Media Queries chapter](https://www.w3schools.com/css/css3_mediaqueries.asp).
+
+* Tip: A more modern way of creating column layouts, is to use CSS Flexbox. However, it is not supported in Internet Explorer 10 and earlier versions. If you require IE6-10 support, use floats (as shown above).
+
+
+## Unequal Columns
+
+![image](https://github.com/user-attachments/assets/3e191d53-c909-4cff-a877-439232870e3c)
+
+
+![image](https://github.com/user-attachments/assets/cd239402-63ff-4258-86dc-fbcc26936d71)
+
+
+## CSS Units
+https://www.w3schools.com/css/css_units.asp
+
+## Absolute Lengths
+
+* The absolute length units are fixed and a length expressed in any of these will appear as exactly that size.
+
+* Absolute length units are not recommended for use on screen, because screen sizes vary so much. However, they can be used if the output medium is known, such as for print layout.
+
+![image](https://github.com/user-attachments/assets/c3819028-21bd-4249-b7fc-6fcc3e6cb90c)
+
+* Pixels (px) are relative to the viewing device. For low-dpi devices, 1px is one device pixel (dot) of the display. For printers and high resolution screens 1px implies multiple device pixels.
+
+## Relative Lengths
+Relative length units specify a length relative to another length property. Relative length units scale better between different rendering mediums.
+
+![image](https://github.com/user-attachments/assets/8240e7e1-a126-4a74-8c5b-d7c2ce937c82)
+
+
 
 ## # What is CSS?
 CSS is use to style an HTML document,how HTML elements should be displayed on screen, paper, or in other media.
@@ -26,6 +71,8 @@ To solve this problem, the World Wide Web Consortium (W3C) created CSS. CSS remo
 
 ![image](https://github.com/user-attachments/assets/d48cf24c-fa2e-496e-9eb9-e0a41c839a83)
 
+Tip: The em and rem units are practical in creating perfectly scalable layout!
+* Viewport = the browser window size. If the viewport is 50cm wide, 1vw = 0.5cm.
 
 ## The CSS Box Model
 The CSS box model is essentially a box that wraps around every HTML element. It consists of: content, padding, borders and margins. 
@@ -1864,4 +1911,135 @@ Required. A list of comma-separated values - where the largest value is chosen
 The min() function uses the smallest value, from a comma-separated list of values, as the property value.
 
 ![image](https://github.com/user-attachments/assets/869d5c00-4a7c-441e-86a3-997a35b74ba8)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
