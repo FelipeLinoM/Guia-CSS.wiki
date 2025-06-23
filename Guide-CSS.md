@@ -167,11 +167,11 @@ li {
 
 * Mesmo que você use display: block em um elemento inline, como <span>, o navegador ainda trata ele como um inline por dentro, ou seja:
 
-/* Ele não aceita elementos block dentro dele, como <div>, <section>, etc */
+* Ele não aceita elementos block dentro dele, como div, section, etc 
 
 * Isso pode causar erros de validação ou até quebrar o layout em alguns navegadores.
 
-Um <span> com display: block não vira um <div>.
+Um span com display: block não vira um div.
 
 ## Hide an Element - display:none or visibility:hidden?
 h1.hidden {
@@ -274,7 +274,10 @@ div {
 
 ![image](https://github.com/user-attachments/assets/d18f9c08-bbba-4cb6-a838-10293f67c589)
 
+
 overflow: hidden;
+
+
 ![image](https://github.com/user-attachments/assets/6b1e5d3d-7ff9-43d0-aa0e-cdea7cc7d5ac)
 
 ![image](https://github.com/user-attachments/assets/b028f8a5-263c-4bcc-911d-75c781cebbc4)
@@ -352,6 +355,7 @@ Compared to display: block, the major difference is that display: inline-block d
 ## Horizontal & Vertical Align
 
 ![image](https://github.com/user-attachments/assets/495988c5-72f5-4501-84ab-8d81cacad1e0)
+
 **Note: Center aligning has no effect if the width property is not set (or set to 100%).**
 
 ### Center Align Text
@@ -424,10 +428,13 @@ EX:
 
 ## Web safe fonts are fonts that are universally installed across all browsers and devices
 ### Fallback Fonts
+
 * However, there are no 100% completely web safe fonts. There is always a chance that a font is not found or is not installed properly.
+
 p {
 font-family: Tahoma, Verdana, sans-serif;
 }
+
 
 **## Best Web Safe Fonts for HTML and CSS**
 * Arial (sans-serif)
@@ -440,7 +447,9 @@ font-family: Tahoma, Verdana, sans-serif;
 * Courier New (monospace)
 * Brush Script MT (cursive)
 
+
 **Note: **Before you publish your website, always check how your fonts appear on different browsers and devices, and always use [fallback fonts]
+
 
 ## Commonly Used Font Fallbacks
 * Serif
@@ -453,6 +462,8 @@ font-family: Tahoma, Verdana, sans-serif;
 * normal - The text is shown normally
 * italic - The text is shown in italics
 * oblique - The text is "leaning" (oblique is very similar to italic, but less supported)
+
+
 
 p.normal {
   font-style: normal;
@@ -546,6 +557,7 @@ p {
   font-size: 0.875em;
 }
 
+
 🔹 body { font-size: 100%; }
 Isso define o tamanho da fonte do corpo (body) como 100% do tamanho padrão do navegador.
 
@@ -555,6 +567,7 @@ A maioria dos navegadores tem um valor padrão de 16px, então:
 
 Serve como base para os elementos filhos (como h1, h2, p), que usam em (unidade relativa ao font-size do pai).
 
+
 🔹 h1 { font-size: 2.5em; }
 2.5em significa: 2.5 vezes o tamanho da fonte do pai.
 
@@ -563,6 +576,7 @@ Como o body tem 16px, o h1 terá:
 2.5 * 16px = 40px
 
 Resultado: o título h1 ficará grande, com 40px de altura.
+
 
 🔹 p { font-size: 0.875em; }
 0.875em = 0.875 * 16px = 14px
@@ -598,14 +612,17 @@ body {
 </style>
 </head>
 
-<head>
+
+
+
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Trirong">
 <style>
 body {
   font-family: "Trirong", serif;
 }
 </style>
-</head>
+
+
 
 **Note:** When specifying a font in CSS, always list at minimum one fallback font (to avoid unexpected behaviors). So, also here you should add a generic font family (like serif or sans-serif) to the end of the list.
 
@@ -1089,6 +1106,7 @@ When using the **shorthand** property **the order of the property values is:**
 * none - Defines no border
 * hidden - Defines a hidden border
 
+
 p.dotted {border-style: dotted;}
 p.dashed {border-style: dashed;}
 p.solid {border-style: solid;}
@@ -1101,10 +1119,13 @@ p.none {border-style: none;}
 p.hidden {border-style: hidden;}
 p.mix {border-style: dotted dashed solid double;}
 
+
 ![image](https://github.com/user-attachments/assets/a892e186-3217-4af7-9cfc-3b8f1ce82f6a)
+
 
 ## Specific Side Widths
 Pode-se definir tamanhos diferentes para cada lado da borda.
+
 
 ## CSS Border Color
 The border-color property is used to set the color of the four borders.
@@ -1116,6 +1137,7 @@ The border-color property is used to set the color of the four borders.
 * transparent
 **Note: If border-color is not set, it inherits the color of the element.**
 
+
 ## CSS Border - Shorthand Property
 border-width
 border-style (required)
@@ -1125,12 +1147,16 @@ p {
 }
 
 ### ## Left Border:
+
 p {
   border-left: 6px solid red;
 }
+
 ![image](https://github.com/user-attachments/assets/42e4ee13-e242-4289-997b-08d0e123ad65)
 
+
 ![image](https://github.com/user-attachments/assets/d635bf52-6142-4ec3-bc62-f4d912c4272b)
+
 
 ## CSS Rounded Borders
 p {
@@ -1187,10 +1213,13 @@ margin: 25px;
 all four margins are 25px
 
 ### The auto Value
+
 * You can set the margin property to auto to horizontally center the element within its container.
 
 * The element will then take up the specified width, and the remaining space will be split equally between the left and right margins.
+
 ![image](https://github.com/user-attachments/assets/f67bc515-a17c-427f-b876-841243b36cef)
+
 
 ![image](https://github.com/user-attachments/assets/7329a7c5-ec16-4e5f-8716-9f3dd9eddeb6)
 
@@ -1414,13 +1443,17 @@ h3 {
   text-decoration-thickness: 25%;
 }
 
+
 p {
   text-decoration-line: underline;
   text-decoration-color: red;
   text-decoration-style: double;
   text-decoration-thickness: 5px;
 }
+
+
 ![image](https://github.com/user-attachments/assets/a696e1aa-6361-47d5-b11a-d8c77145ff4d)
+
 
 ## The Shorthand Property
 
@@ -1484,7 +1517,10 @@ h1 {
 h2 {
   letter-spacing: -2px;
 }
+
+
 ![image](https://github.com/user-attachments/assets/dfd8ecf2-e776-4f37-912c-0eb61e1c71ef)
+
 
 ## Line Height
 The line-height property is used to specify the space between lines:
@@ -1569,6 +1605,8 @@ O blur effect (efeito de desfoque) é um efeito visual que faz com que um elemen
 * Aplicar em imagens, fundos ou textos.
 
 ![image](https://github.com/user-attachments/assets/82890b2c-e68f-4536-9a57-c7e6a86861f6)
+
+
 h1 {
   color: white;
   text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
