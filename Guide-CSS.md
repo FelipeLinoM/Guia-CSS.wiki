@@ -67,10 +67,42 @@ If there are two or more CSS rules that point to the same element, the selector 
 
 ![image](https://github.com/user-attachments/assets/59f5f894-2fdc-4710-8608-42eb75519ae7)
 
+ID selectors have a higher specificity than attribute selectors - Look at the following three code lines:
 
 ![image](https://github.com/user-attachments/assets/ac61b9aa-e332-4ab1-86f2-9e6f60c7a66b)
 
-ID selectors have a higher specificity than attribute selectors - Look at the following three code lines:
+![image](https://github.com/user-attachments/assets/01d1eb05-1866-46a2-93ed-f0882a9ecde7)
+
+the first rule is more specific than the other two, and will therefore be applied.
+
+Contextual selectors are more specific than a single element selector - The embedded style sheet is closer to the element to be styled. So in the following situation
+
+![image](https://github.com/user-attachments/assets/d495e95a-db2c-46ac-a84e-62ddb74c21ce)
+
+
+## What is !important?
+In fact, if you use the !important rule, it will override ALL previous styling rules for that specific property on that element!
+
+![image](https://github.com/user-attachments/assets/6839cafb-e24b-497d-a996-540add933cbc)
+
+![image](https://github.com/user-attachments/assets/751486ee-ef28-4608-9edc-cdec2cd3a0e9)
+
+The only way to override an !important rule is to include another !important rule on a declaration with the same (or higher) specificity in the source code - and here the problem starts! This makes the CSS code confusing and the debugging will be hard, especially if you have a large style sheet!
+
+![image](https://github.com/user-attachments/assets/b39a5f6e-de48-401b-aa40-a5c9da2fdb9f)
+
+![image](https://github.com/user-attachments/assets/b27a4cb8-4380-4ddb-b2cb-b642cd54e15a)
+
+## Maybe One or Two Fair Uses of !important
+
+One way to use !important is if you have to override a style that cannot be overridden in any other way. This could be if you are working on a Content Management System (CMS) and cannot edit the CSS code. Then you can set some custom styles to override some of the CMS styles.
+
+Another way to use !important is: Assume you want a special look for all buttons on a page. Here, buttons are styled with a gray background color, white text, and some padding and border:
+
+To "force" all buttons to have the same look, no matter what, we can add the !important rule to the properties of the button, like this:
+
+![image](https://github.com/user-attachments/assets/268bbf0f-ede7-4f71-a010-e22e8ede21f1)
+
 
 ## # What is CSS?
 CSS is use to style an HTML document,how HTML elements should be displayed on screen, paper, or in other media.
