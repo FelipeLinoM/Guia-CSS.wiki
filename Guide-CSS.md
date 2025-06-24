@@ -60,6 +60,17 @@ Relative length units specify a length relative to another length property. Rela
 ![image](https://github.com/user-attachments/assets/8240e7e1-a126-4a74-8c5b-d7c2ce937c82)
 
 
+## What is Specificity?
+If there are two or more CSS rules that point to the same element, the selector with the highest specificity will "win", and its style declaration will be applied to that HTML element.
+
+## Specificity Hierarchy
+
+![image](https://github.com/user-attachments/assets/59f5f894-2fdc-4710-8608-42eb75519ae7)
+
+
+![image](https://github.com/user-attachments/assets/ac61b9aa-e332-4ab1-86f2-9e6f60c7a66b)
+
+ID selectors have a higher specificity than attribute selectors - Look at the following three code lines:
 
 ## # What is CSS?
 CSS is use to style an HTML document,how HTML elements should be displayed on screen, paper, or in other media.
